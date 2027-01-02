@@ -1,0 +1,28 @@
+# Право PRO
+> Каталог проектов юридических документов для самостоятельного заполнения. Демонстрационная витрина; продажа, оплата и выдача отключены.
+
+## Публичные страницы (описания проектов)
+- [Главная](https://pravoblank.ru/): интерактивная демонстрация.
+- [Текстовый каталог](https://pravoblank.ru/documents/): состав проектов комплектов.
+- [Постановка автомобиля на государственный учёт](https://pravoblank.ru/documents/auto-registration/): проект, недоступен для покупки.
+- [Смена владельца зарегистрированного автомобиля](https://pravoblank.ru/documents/auto-owner-change/): проект, недоступен для покупки.
+- [Возражения на судебный приказ (в срок)](https://pravoblank.ru/documents/court-order-objection-timely/): проект, недоступен для покупки.
+- [Возражения на судебный приказ после истечения срока](https://pravoblank.ru/documents/court-order-objection-late/): проект, недоступен для покупки.
+- [Внесудебное банкротство МФЦ и список кредиторов](https://pravoblank.ru/documents/mfc-insolvency/): проект, недоступен для покупки.
+- [ОСАГО: отказ в денежном возмещении](https://pravoblank.ru/documents/osago-cash-compensation-refusal/): проект, недоступен для покупки.
+- [ОСАГО: недоплата денежного возмещения](https://pravoblank.ru/documents/osago-cash-compensation-underpayment/): проект, недоступен для покупки.
+- [Возврат цены товара с недостатком](https://pravoblank.ru/documents/consumer-defective-goods-refund/): проект, недоступен для покупки.
+- [Обмен качественного товара или возврат при отсутствии аналога](https://pravoblank.ru/documents/consumer-quality-goods-exchange/): проект, недоступен для покупки.
+- [Договор купли-продажи автомобиля между гражданами](https://pravoblank.ru/documents/auto-sale-agreement/): проект, недоступен для покупки.
+- [Акт приёма-передачи автомобиля](https://pravoblank.ru/documents/auto-transfer-act/): проект, недоступен для покупки.
+- [Иск о взыскании основного долга по займу](https://pravoblank.ru/documents/court-loan-principal-claim/): проект, недоступен для покупки.
+- [Досудебное требование возврата займа](https://pravoblank.ru/documents/loan-repayment-demand/): проект, недоступен для покупки.
+- [Ходатайство о приобщении доказательств](https://pravoblank.ru/documents/court-evidence-motion/): проект, недоступен для покупки.
+- [Поворот исполнения отменённого судебного приказа](https://pravoblank.ru/documents/court-order-reversal/): проект, недоступен для покупки.
+- [Прекращение исполнительного производства после отмены приказа](https://pravoblank.ru/documents/bailiff-termination/): проект, недоступен для покупки.
+- [Расторжение брака без спора о детях](https://pravoblank.ru/documents/family-divorce-no-child-dispute/): проект, недоступен для покупки.
+- [Судебный приказ по алиментам на одного ребёнка](https://pravoblank.ru/documents/family-child-support-order-one-child/): проект, недоступен для покупки.
+- [Требование выплаты начисленной зарплаты и компенсации](https://pravoblank.ru/documents/labor-wage-arrears/): проект, недоступен для покупки.
+- [Заявление о выдаче документов, связанных с работой](https://pravoblank.ru/documents/labor-document-request/): проект, недоступен для покупки.
+
+Право PRO не является государственным сервисом. Этот навигационный файл не подтверждает качество документов, не содержит самих платных файлов и не является гарантией отображения ресурса в ответах ИИ.
